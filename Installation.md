@@ -31,5 +31,5 @@
 7. Launch it, see if its work, if it was, you are basically done!
 
 ## Optional (all platforms)
-(Optional) If you want to install the custom Orange-themed Gamepad UI with Verdana & Trebuchet MS font (looks similar to the console version), 
+(Optional) If you want to install the custom Orange-themed Gamepad UI with Verdana & Trebuchet MS font (inspired by the X360/PS3 Orange Box menu UI), 
 put the VPK file into hl2\custom folder (if it doesn't exist, create it).
