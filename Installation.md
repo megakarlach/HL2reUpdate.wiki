@@ -29,3 +29,7 @@
 5. Open "1. Linux Binaries (untested)" folder, copy everything then paste on "Half-Life 2 Update" folder, overwrite everything.
 6. Open "2. Assets" folder, copy everything & paste on "Half-Life 2 Update" folder
 7. Launch it, see if its work, if it was, you are basically done!
+
+## Optional (all platforms)
+(Optional) If you want to install the custom Orange-themed Gamepad UI with Verdana & Trebuchet MS font (looks similar to the console version), 
+put the VPK file into hl2\custom folder (if it doesn't exist, create it).
