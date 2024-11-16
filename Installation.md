@@ -2,7 +2,8 @@
 1. [Buy original Half-Life 2](https://store.steampowered.com/app/220) (you don't need to download the original version unless you want to play the episodes, as HL2 Update is standalone)
 2. [Download and Install Half-Life 2: Update from Steam](https://store.steampowered.com/app/290930)
 3. [Download the latest reUpdate patch](https://github.com/megakarlach/HL2reUpdate/releases) (includes Installer/Manual Install)
-Currently as of 20th anniversary, HL2 is currently free until Nov 18, 2024.
+
+Currently as of 20th anniversary, Half-Life 2 is currently free until Nov 18, 2024, so go get it before it's too late.
 
 ## Installation / Update (Windows)
 1. _IMPORTANT:_ Uninstall the previous version of reUpdate, then verify your game before installing.
