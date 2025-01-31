@@ -18,7 +18,7 @@ and set MSAA to Override, and 4x (or 8xQ). Both must match to produce the correc
 
 Next, set LOD bias to "-1.0000" (for 4x SGSSAA) or "-1.5000" (for 8x SGSSAA), then apply.
 
-**NOTE: **Highly recommend that you export the profile, since if you update the NVIDIA drivers, it will overwrite the value in the profile and disable SGSSAA.
+**NOTE:** Highly recommend that you export the profile, since if you update the NVIDIA drivers, it will overwrite the value in the profile and disable SGSSAA.
 
 ## Other
 - Simply max your settings out (Classic Particles are optional and personal preferences), and set Shader to Very High for bicubic lightmap filtering.
