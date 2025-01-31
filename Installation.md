@@ -6,7 +6,7 @@
 Currently as of 20th anniversary, Half-Life 2 is currently free until Nov 18, 2024, so go get it before it's too late.
 
 ## Installation / Update (Windows)
-1. _IMPORTANT:_ Uninstall the previous version of reUpdate, then verify your game before installing.
+1. _IMPORTANT:_ Uninstall the previous version of reUpdate (if you upgrade from 1.x.x.x to 2.0.0.0), then verify your game before installing. For 2.0.0.0 version, you can update directly (even to latest Beta) without uninstalling.
 2. Extract the downloaded zip, then choose your install method:
 ### Installer method
 1. Run the installer, then click "Agree".
@@ -18,6 +18,8 @@ Currently as of 20th anniversary, Half-Life 2 is currently free until Nov 18, 20
 2. Find the game install folder, example: C:\Program Files (x86)\Steam\steamapps\common\Half-Life 2 Update (different on most systems)
 3. Install it by drag & drop and overwrite it (make sure game is closed)
 4. Launch it on Steam, see if its work, if it was, you are basically done!
+
+NOTE: Beta or newer version may have different installation method so make sure to check that one aswell.
 
 ## Installation / Update (Mac, 32-bit only)
 0. _IMPORTANT:_ Uninstall the previous version of reUpdate, then verify your game before installing.
@@ -32,7 +34,7 @@ For legal reasons (because the methods involving building executable from TF2 le
 included on this zip.
 5. Launch it on Steam, see if its work, if it was, you are basically done!
 
-NOTE: Mac version are untested, so I'm not sure if it's working or not since I never have a Mac.
+NOTE: Mac version are untested, so I'm not sure if it's working or not since I never have a Mac. NOTE 2: nillerusr port only support pre-20th anniversary version (basically reUpdate 1.x, but I will plan to make it available on Mac, allowing users to play 20th anniversary version of the map, but without 20th anniversary features like classic particles and smoother lightmap because Valve has dropped support for Mac back in 2024, and because nillerusr port is based on pre-20th anniversary SDK).
 
 ## Installation / Update (Linux)
 0. _IMPORTANT:_ Uninstall the previous version of reUpdate, then verify your game before installing.
@@ -44,7 +46,7 @@ NOTE: Mac version are untested, so I'm not sure if it's working or not since I n
 3. Open "2. Assets" folder, copy everything & paste on "Half-Life 2 Update" folder
 4. Launch it on Steam, see if its work, if it was, you are basically done!
 
-NOTE: Linux version are currently based off the Nov 17, 2023 patch. And users are reporting issues with it (even through it worked fine on my systems after fixing a mistake).
+NOTE: Linux version are currently based off the Nov 17, 2023 patch. And users are reporting issues with it (even through it worked fine on my systems after fixing a mistake). LATEST BETA is not available on Linux yet.
 
 ## Optional (all platforms)
 (Optional) If you want to install the custom Orange-themed Gamepad UI with Verdana & Trebuchet MS font (inspired by the X360/PS3 Orange Box menu UI), 
