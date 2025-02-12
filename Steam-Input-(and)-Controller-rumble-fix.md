@@ -4,7 +4,7 @@ Due to how Steam Input works server-side, Half-Life 2: Update, by default, even 
 **There are three workarounds:**
 * **(Recommended)** Simply create a new layout, go to Templates, select Keyboard & Mouse, then, Apply Layout.
 * * Next, to enable D-Pad weapon switching, type "hud_fastswitch 2" on console.
-* * And finally, to fix controller vibration, see [[Steam-Input---Controller-rumble-fix#vibrationrumble-fix|Vibration/rumble fix]] section.
+* * And finally, to fix controller vibration, see [Vibration/rumble fix](https://github.com/megakarlach/HL2reUpdate/wiki/Steam-Input---Controller-rumble-fix#vibrationrumble-fix) section.
 ![image](https://github.com/user-attachments/assets/b1cd2682-c922-443d-bab1-7127991c40cf)
 * Trick the game into thinking it's "Half-Life 2", by using Half-Life 2 AppID.
 * * To do this, go to "hl2" folder, edit steam.inf, change "290930" to "220", save, then open steam_appid.txt, change "290930" to "220" aswell. Then launch the game (you might need to restart it two times for it to work). After that, Steam Input should work
